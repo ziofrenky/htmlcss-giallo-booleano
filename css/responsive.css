@@ -1,1 +1,40 @@
 /* Soluzione qui */
+@media screen and (width >=750px) {
+    #topbar {
+        justify-content: start;
+    }
+
+    #logo {
+        font-size: 2rem;
+    }
+
+    .recipe-title {
+        padding-top: 20px;
+    }
+
+    .recipe-origin {
+        display: inline;
+    }
+
+    .recipe-name,
+    .recipe-origin {
+        font-size: 2rem;
+    }
+
+    .quick-notes>ul {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 20px;
+
+    }
+
+    .quick-notes>ul>li {
+        flex-shrink: 1;
+        flex-grow: 1;
+        flex: 0 0 calc(100% / 3 - 40px);
+    }
+
+    .quick-notes>ul>li :last-child {}
+}
