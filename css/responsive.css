@@ -43,14 +43,53 @@
 
     }
 
-
     .presentation>p>img {
         float: left;
         margin-right: 20px;
     }
+}
 
+@media screen and (width >=992px) {
 
+    #logo {
+        font-size: 3rem;
+    }
 
+    .quick-notes>ul {
 
+        flex-direction: column;
+        gap: 5px;
+
+    }
+
+    .recipe-card {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+
+    .recipe-video {
+        flex-basis: 70%;
+    }
+
+    .recipe-info {
+        flex-basis: 30px;
+    }
+
+    .well {
+        width: 250px;
+    }
+
+    .btn>.label {
+        display: inline;
+
+    }
+
+    footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
 
 }
