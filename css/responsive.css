@@ -25,16 +25,32 @@
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
-        justify-content: space-between;
+        justify-content: flex-start;
         gap: 20px;
-
+        flex-grow: 1;
     }
 
     .quick-notes>ul>li {
-        flex-shrink: 1;
-        flex-grow: 1;
-        flex: 0 0 calc(100% / 3 - 40px);
+        flex: 0 0 calc((100% - 40px) / 3);
     }
 
-    .quick-notes>ul>li :last-child {}
+    .btn {
+        padding: 10px 40px;
+    }
+
+    .ads {
+        display: block;
+
+    }
+
+
+    .presentation>p>img {
+        float: left;
+        margin-right: 20px;
+    }
+
+
+
+
+
 }
