@@ -1,4 +1,42 @@
 /* Soluzione qui */
+@font-face {
+    font-family: "Montserrat";
+    src: url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&");
+}
+
+@font-face {
+    font-family: "Nerko";
+    src: url("https://fonts.googleapis.com/css2?amily=Nerko+One&display=swap");
+
+}
+
+body {
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+#logo {
+    font-family: "Nerko", Arial, sans-serif;
+}
+
+p {
+    text-align: justify;
+}
+
+@media screen and (width >=576px) {
+
+    .presentation>p>img {
+        float: left;
+        margin-right: 20px;
+    }
+
+    .btn {
+        padding: 10px 40px;
+    }
+
+}
+
+
+
 @media screen and (width >=750px) {
     #topbar {
         justify-content: start;
@@ -34,19 +72,12 @@
         flex: 0 0 calc((100% - 40px) / 3);
     }
 
-    .btn {
-        padding: 10px 40px;
-    }
-
     .ads {
         display: block;
 
     }
 
-    .presentation>p>img {
-        float: left;
-        margin-right: 20px;
-    }
+
 }
 
 @media screen and (width >=992px) {
